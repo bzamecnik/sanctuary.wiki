@@ -36,9 +36,14 @@ We notice there exist a few services that manage the ML process for us:
 
 The big cloud ML services usually make you pay for the model training time and predictions. Often deep learning on GPUs is not available, nor tools to manage the models and their results. Only BigML allows to manage the models and compare their results. However, it's limited only to their own decision trees. YHat is an option only for big companies, who can pay the big price.
 
+## Existing projects
+
 I tried searching also on [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) for such a tool and found only one distantly relevant project:
 
 - https://github.com/yandex/rep - reproducible training
+- **[sacred](https://sacred.readthedocs.io/en/latest/)**
+  - nice Python tool for organizing experiments, parameters, results and making them reproducible
+  - it solves an important part of the problem
 
 Still no tool to manage training of models and compare their results.
 
