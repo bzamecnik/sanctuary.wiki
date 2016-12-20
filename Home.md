@@ -1,4 +1,4 @@
-Welcome to the melon wiki!
+Welcome to the sanctuary wiki!
 
 - [Motivation](Motivation)
 - [Requirements](Requirements)
